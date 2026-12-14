@@ -1,7 +1,7 @@
 # Emote Forge Upload Studio Bridge
 
 [![Install: Greasy Fork](https://img.shields.io/badge/Install-Greasy%20Fork-315CA8?style=for-the-badge&labelColor=24283B)](https://greasyfork.org/en/scripts/605370-emoji-gg-upload-studio-worker)
-[![Support Chase on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Chase-A83B55?style=for-the-badge&logo=kofi&logoColor=white&labelColor=24283B)](https://ko-fi.com/itschase)
+[![kofi: buy me a coffee](https://img.shields.io/badge/kofi-buy%20me%20a%20coffee-blue?style=for-the-badge)](https://ko-fi.com/itschase)
 ![Component: Version-matched bridge](https://img.shields.io/badge/Component-Version--matched%20bridge-176B70?style=for-the-badge&labelColor=24283B)
 [![License: MIT](https://img.shields.io/badge/License-MIT-49566D?style=for-the-badge&labelColor=24283B)](LICENSE)
 
